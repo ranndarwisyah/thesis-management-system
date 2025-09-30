@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ff4d4d, #ff99cc); /* Matches README's red-to-pink gradient */
+            color: #333;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff4d4d;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        a:hover {
+            background-color: #e63939;
+        }
+        .emoji {
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Report Management System <span class="emoji">👁</span></h1>
+        <p>
+            A Streamlit web application for managing reports such as theses and DEPPP files. Upload PDFs, extract metadata, 
+            analyze abstracts, store data in Supabase with embeddings, and perform semantic searches with RAG chat.
+        </p>
+        <p>
+            Explore features like report uploading, database viewing, and advanced analysis powered by transformers and sentence embeddings.
+        </p>
+        <a href="http://localhost:7860">Launch the Report Management System</a>
+        <p>
+            <small>Built with Streamlit, PyPDF2, Transformers, and Supabase. Deployed on Hugging Face Spaces.</small>
+        </p>
+    </div>
+</body>
+</html>
